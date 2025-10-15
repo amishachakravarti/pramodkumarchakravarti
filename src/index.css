@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  height:100vh;
+   /* background: #fafafa; */
+  color:black;
+  font-family: 'outfit';
+}
+body {
+    background: 
+        linear-gradient(45deg, #f8f9fa 25%, transparent 25%) -50px 0,
+        linear-gradient(-45deg, #f8f9fa 25%, transparent 25%) -50px 0,
+        linear-gradient(45deg, transparent 75%, #f8f9fa 75%) -50px 0,
+        linear-gradient(-45deg, transparent 75%, #f8f9fa 75%) -50px 0;
+    background-size: 100px 100px;
+    background-color: white;
+}
